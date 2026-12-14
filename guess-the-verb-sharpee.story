@@ -29,9 +29,8 @@ story
 ## ROOMS
 ## ===========================================================================
 
-create the Front Porch
+create the Front Porch aka porch
   a room
-  aka porch
   east to the Hallway through the front door
 
   A sagging wooden porch wraps around the front of the house. A woven doormat
@@ -40,9 +39,8 @@ create the Front Porch
 
   The front door leads inside to the east.
 
-create the Hallway
+create the Hallway aka hall, dim hallway
   a room
-  aka hall, dim hallway
   east to the Study
   south to the Kitchen
   up to the Attic
@@ -53,9 +51,8 @@ create the Hallway
   Doors lead east to a study and south to the kitchen. A narrow staircase
   leads up.
 
-create the Study
+create the Study aka wood-paneled study, paneled study
   a room
-  aka wood-paneled study, paneled study
 
   A wood-paneled study with built-in bookshelves. A heavy desk sits in the
   center, its drawers shut. An oil painting of a woman hangs on the far wall.
@@ -63,9 +60,8 @@ create the Study
 
   The hallway is back to the west.
 
-create the Kitchen
+create the Kitchen aka rustic kitchen
   a room
-  aka rustic kitchen
   south to the Garden
 
   A rustic kitchen with stone counters and a deep ceramic sink. Copper pots
@@ -73,9 +69,8 @@ create the Kitchen
 
   The hallway is north. A doorway leads south to the garden.
 
-create the Garden
+create the Garden aka overgrown garden
   a room
-  aka overgrown garden
 
   An overgrown garden behind the house. A flower bed runs along the back
   wall, thick with weeds. A small shed leans in one corner with its door
@@ -83,9 +78,8 @@ create the Garden
 
   The kitchen doorway is back to the north.
 
-create the Attic
+create the Attic aka cramped attic
   a room
-  aka cramped attic
 
   A cramped attic under sloping eaves, thick with dust. A dusty shelf holds
   an old music box. A heavy steamer trunk sits against the wall.
@@ -96,10 +90,9 @@ create the Attic
 ## THE PLAYER
 ## ===========================================================================
 
-create the visitor
+create the visitor aka me, myself, self
   a person
   playable
-  aka me, myself, self
   starts in the Front Porch
 
   As good-looking as ever.
@@ -108,15 +101,13 @@ create the visitor
 ## FRONT PORCH
 ## ===========================================================================
 
-create the front door
-  a door, lockable with the iron key, knockable
-  aka oak door, door, keyhole, heavy door, old-fashioned keyhole, green paint, peeling paint
+create the front door aka oak door, door, keyhole, heavy door, old-fashioned keyhole, green paint, peeling paint
+  a door, singular, lockable with the iron key, knockable
 
   A heavy oak door with peeling green paint and an old-fashioned keyhole.
 
-create the woven doormat
-  a thing
-  aka mat, rug, welcome mat, doormat, corner, welcome
+create the woven doormat aka mat, rug, welcome mat, doormat, corner, welcome
+  a thing, singular
   hides-the-key
   in the Front Porch
   states: flat, lifted
@@ -144,15 +135,13 @@ create the woven doormat
     phrase key-found
   end on
 
-create the iron key
-  a thing
-  aka old key, heavy key, house key, key
+create the iron key aka old key, heavy key, house key, key
+  a thing, singular
 
   A heavy iron key, dark with age.
 
-create the brass doorbell
-  a thing
-  aka bell, button, buzzer, door bell, doorbell, door frame, tarnished doorbell, frame
+create the brass doorbell aka bell, button, buzzer, door bell, doorbell, door frame, tarnished doorbell, frame
+  a thing, singular
   scenery, ringable
   in the Front Porch
 
@@ -166,18 +155,16 @@ create the brass doorbell
     refuse pull-button
   end on
 
-create the sagging porch
-  a thing
-  aka boards, railing, wooden porch, front porch, paint, old paint
+create the sagging porch aka boards, railing, wooden porch, front porch, paint, old paint
+  a thing, singular
   scenery
   in the Front Porch
 
   Weathered boards that sag under your weight. The paint peeled away long
   ago.
 
-create the old house
-  a thing
-  aka house, home, facade, front of the house, windows, window
+create the old house aka house, home, facade, front of the house, windows, window
+  a thing, singular
   scenery
   in the Front Porch
 
@@ -188,9 +175,8 @@ create the old house
 ## HALLWAY
 ## ===========================================================================
 
-create the coat rack
-  a thing
-  aka rack, hook, hooks, stand, wooden rack
+create the coat rack aka rack, hook, hooks, stand, wooden rack
+  a thing, singular
   scenery
   in the Hallway
 
@@ -203,9 +189,8 @@ create the coat rack
     phrase matchbook-found
   end on
 
-create the old overcoat
-  a thing
-  aka coat, jacket, overcoat, wool coat, dusty coat, pockets, pocket, moth-eaten coat
+create the old overcoat aka coat, jacket, overcoat, wool coat, dusty coat, pockets, pocket, moth-eaten coat
+  a thing, singular
   scenery
   in the Hallway
 
@@ -227,15 +212,13 @@ create the old overcoat
     phrase matchbook-found
   end on
 
-create the matchbook
-  a thing
-  aka matches, book of matches, small book
+create the matchbook aka matches, book of matches, small book
+  a thing, singular
 
   A small book of matches from 'The Golden Lantern.' A few matches remain.
 
-create the narrow staircase
-  a thing
-  aka stairs, staircase, steps, stair, wooden staircase, shadows
+create the narrow staircase aka stairs, staircase, steps, stair, wooden staircase, shadows
+  a thing, singular
   scenery, climbable
   in the Hallway
 
@@ -245,25 +228,22 @@ create the narrow staircase
     refuse climb-stairs
   end on
 
-create the faded wallpaper
-  a thing
-  aka wallpaper, wall, walls, paper, floral pattern, pattern, seams, seam
+create the faded wallpaper aka wallpaper, wall, walls, paper, floral pattern, pattern, seams, seam
+  a thing, singular
   scenery
   in the Hallway
 
   Yellowed wallpaper with a faded floral pattern, peeling at the seams.
 
-create the creaking floorboards
+create the creaking floorboards aka floor, floorboard, boards, floorboards
   a thing
-  aka floor, floorboard, boards, floorboards
   scenery, plural
   in the Hallway
 
   Dark wooden floorboards that creak underfoot.
 
-create the inner doors
+create the inner doors aka doors, study door, kitchen door, inner door
   a thing
-  aka doors, study door, kitchen door, inner door
   scenery, plural
   in the Hallway
 
@@ -274,17 +254,15 @@ create the inner doors
 ## STUDY
 ## ===========================================================================
 
-create the study bookshelves
+create the study bookshelves aka bookshelves, bookshelf, shelves, books, book, volumes, volume
   a thing
-  aka bookshelves, bookshelf, shelves, books, book, volumes, volume
-  scenery, plural
+  scenery, plural of study bookshelf
   in the Study
 
   Floor-to-ceiling shelves packed with dusty volumes. Nothing stands out.
 
-create the heavy desk
-  a container
-  aka desk, drawers, drawer, mahogany desk, handles, handle, brass handles, center, centre
+create the heavy desk aka desk, drawers, drawer, mahogany desk, handles, handle, brass handles, center, centre
+  a container, singular
   scenery, openable
   in the Study
 
@@ -301,9 +279,8 @@ create the heavy desk
       A mahogany desk with brass handles. The drawers are open.
   end on
 
-create the winding key
-  a thing
-  aka butterfly key, small key, delicate key
+create the winding key aka butterfly key, small key, delicate key
+  a thing, singular
   in the heavy desk
 
   A small key shaped like a butterfly, clearly meant for winding something
@@ -313,9 +290,8 @@ create the winding key
     award winding-key
   end after
 
-create the oil painting
-  a thing
-  aka painting, portrait, picture, frame, woman, grandmother, stern woman, collar, high collar
+create the oil painting aka painting, portrait, picture, frame, woman, grandmother, stern woman, collar, high collar
+  a thing, singular
   scenery, pushable, pullable, hides-the-safe
   in the Study
   states: hung, aside
@@ -353,9 +329,8 @@ create the oil painting
     change the oil painting to aside
   end after
 
-create the wall safe
-  a container
-  aka safe, iron safe, combination, dial, dials, lock, combination lock, three-dial lock, safe door
+create the wall safe aka safe, iron safe, combination, dial, dials, lock, combination lock, three-dial lock, safe door
+  a container, singular of wall safes
   scenery, openable, dialable
   states: sealed, dialed
 
@@ -380,16 +355,14 @@ create the wall safe
     award safe-opened
   end on
 
-create the clock spring
-  a thing
-  aka spring, coiled spring, metal spring, coil
+create the clock spring aka spring, coiled spring, metal spring, coil
+  a thing, singular
   in the wall safe
 
   A tightly coiled metal spring, the kind found inside clockwork.
 
-create the stone fireplace
-  a thing
-  aka fireplace, hearth, grate, fire, logs, log, chimney, flames, flame, firelight, corner
+create the stone fireplace aka fireplace, hearth, grate, fire, logs, log, chimney, flames, flame, firelight, corner
+  a thing, singular
   scenery, lightable
   in the Study
   states: cold, burning
@@ -405,9 +378,8 @@ create the stone fireplace
       The fireplace crackles with warm flames. The logs glow orange.
   end on
 
-create the hearthstone
-  a thing
-  aka hearth stone, soot, flat stone, broad stone, numbers, number, base
+create the hearthstone aka hearth stone, soot, flat stone, broad stone, numbers, number, base
+  a thing, singular
   scenery
   in the Study
 
@@ -423,9 +395,8 @@ create the hearthstone
       hearthstone: 7 - 3 - 9.
   end on
 
-create the wood paneling
-  a thing
-  aka paneling, panels, panel, wood, far wall, wall, walls
+create the wood paneling aka paneling, panels, panel, wood, far wall, wall, walls
+  a thing, singular
   scenery
   in the Study
 
@@ -435,17 +406,15 @@ create the wood paneling
 ## KITCHEN
 ## ===========================================================================
 
-create the stone counters
+create the stone counters aka counter, countertop, countertops
   a thing
-  aka counter, countertop, countertops
   scenery, plural
   in the Kitchen
 
   Heavy stone countertops, cracked but solid.
 
-create the ceramic sink
-  a thing
-  aka sink, faucet, tap, basin, farmhouse sink, brass faucet
+create the ceramic sink aka sink, faucet, tap, basin, farmhouse sink, brass faucet
+  a thing, singular
   scenery
   in the Kitchen
 
@@ -455,17 +424,15 @@ create the ceramic sink
     refuse turn-sink
   end on
 
-create the copper pots
+create the copper pots aka pots, pans, pot, pan, iron hooks, hooks, hook
   a thing
-  aka pots, pans, pot, pan, iron hooks, hooks, hook
   scenery, plural
   in the Kitchen
 
   Tarnished copper pots hanging from iron hooks. Decorative now.
 
-create the recipe card
-  a thing
-  aka recipe, card, note, handwritten, handwriting, lavender, shortbread, butter, sugar, flour, ingredients
+create the recipe card aka recipe, card, note, handwritten, handwriting, lavender, shortbread, butter, sugar, flour, ingredients
+  a thing, singular
   scenery, readable
   in the Kitchen
 
@@ -479,9 +446,8 @@ create the recipe card
       the garden.
   end on
 
-create the kitchen doorway
-  a thing
-  aka doorway, south doorway, garden doorway
+create the kitchen doorway aka doorway, south doorway, garden doorway
+  a thing, singular
   scenery
   in the Kitchen
 
@@ -491,9 +457,8 @@ create the kitchen doorway
 ## GARDEN
 ## ===========================================================================
 
-create the flower bed
-  a thing
-  aka bed, flowers, weeds, soil, dirt, earth, ground, back wall, wall
+create the flower bed aka bed, flowers, weeds, soil, dirt, earth, ground, back wall, wall
+  a thing, singular
   scenery, diggable with the garden trowel
   in the Garden
   states: packed, dug
@@ -510,41 +475,36 @@ create the flower bed
     phrase dig-found
   end on
 
-create the garden trowel
-  a thing
-  aka trowel, spade, shovel, tool, short-handled trowel, rusty trowel
+create the garden trowel aka trowel, spade, shovel, tool, short-handled trowel, rusty trowel
+  a thing, singular
   in the Garden
 
   A short-handled garden trowel, rusty but solid.
 
-create the brass mechanism
-  a thing
-  aka mechanism, gears, gear, clockwork, innards, drum, pins, pin, brass thing, tiny drum, bumps, raised bumps
+create the brass mechanism aka mechanism, gears, gear, clockwork, innards, drum, pins, pin, brass thing, tiny drum, bumps, raised bumps
+  a thing, singular
 
   A small brass mechanism -- gears, pins, and a tiny drum with raised bumps.
   The innards of a music box.
 
-create the garden shed
-  a thing
-  aka shed, shack, shed door, cobwebs, roof, sagging roof, corner, shelves, empty shelves
+create the garden shed aka shed, shack, shed door, cobwebs, roof, sagging roof, corner, shelves, empty shelves
+  a thing, singular
   scenery
   in the Garden
 
   A small wooden shed with a sagging roof. The door hangs open, revealing
   empty shelves and cobwebs inside.
 
-create the house behind
-  a thing
-  aka house, home, back of the house, rear, windows, window
+create the house behind aka house, home, back of the house, rear, windows, window
+  a thing, singular
   scenery
   in the Garden
 
   The back of the house, its windows blank. The kitchen doorway is the way
   back in, to the north.
 
-create the garden doorway
-  a thing
-  aka doorway, kitchen doorway, north doorway
+create the garden doorway aka doorway, kitchen doorway, north doorway
+  a thing, singular
   scenery
   in the Garden
 
@@ -554,9 +514,8 @@ create the garden doorway
 ## ATTIC
 ## ===========================================================================
 
-create the dusty shelf
-  a supporter
-  aka shelf, plank, studs, wall studs
+create the dusty shelf aka shelf, plank, studs, wall studs
+  a supporter, singular of dusty shelves
   scenery
   in the Attic
 
@@ -566,9 +525,8 @@ create the dusty shelf
     refuse shelf-nailed
   end on
 
-create the old music box
-  aka box, music box, wooden box, lid, rose-carved lid, keyhole, melody, tune, cavity
-  a container, windable, repairable
+create the old music box aka box, music box, wooden box, lid, rose-carved lid, keyhole, melody, tune, cavity
+  a container, singular, windable, repairable
   on the dusty shelf
 
   A wooden music box with a rose-carved lid and a small keyhole on the side.
@@ -588,9 +546,8 @@ create the old music box
       installed inside, ready to be wound.
   end on
 
-create the steamer trunk
-  a container
-  aka trunk, chest, old trunk, steamer, fittings, brass fittings, slot, heavy trunk, battered trunk, lock
+create the steamer trunk aka trunk, chest, old trunk, steamer, fittings, brass fittings, slot, heavy trunk, battered trunk, lock
+  a container, singular
   scenery, openable
   in the Attic
   states: latched, released
@@ -619,9 +576,8 @@ create the steamer trunk
     refuse when the steamer trunk is latched: unlock-trunk-hint
   end on
 
-create the family locket
-  a thing
-  aka locket, silver locket, heirloom, necklace, chain, photograph, photo, fine chain, tiny photograph, faded photograph, grandmother, woman, young woman
+create the family locket aka locket, silver locket, heirloom, necklace, chain, photograph, photo, fine chain, tiny photograph, faded photograph, grandmother, woman, young woman
+  a thing, singular
   in the steamer trunk
 
   A silver locket on a fine chain. Inside, a tiny photograph shows your
@@ -633,10 +589,9 @@ create the family locket
     win victory
   end after
 
-create the sloping eaves
+create the sloping eaves aka eaves, rafters, beams, ceiling, dust, wall, walls
   a thing
-  aka eaves, rafters, beams, ceiling, dust, wall, walls
-  scenery, plural
+  scenery, plural of sloping eave
   in the Attic
 
   Low rafters and dusty beams. You have to duck in places.
@@ -1410,9 +1365,8 @@ define phrase verbs-text
   Meta:      HELP, VERBS, SAVE, RESTORE, QUIT
 end phrase
 
-create the attic stairs
-  a thing
-  aka stairs, staircase, steps, stair, stairway
+create the attic stairs aka stairs, staircase, steps, stair, stairway
+  a thing, plural
   scenery, climbable
   in the Attic
 
